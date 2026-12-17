@@ -21,6 +21,7 @@ jobs:
           mkdir -p "$(dirname "$TAP_DIR")"
           rm -rf "$TAP_DIR"
           ln -s "$PWD/tap" "$TAP_DIR"
+          brew trust nextxch/tap
           brew style nextxch/tap/nextxch-desktop
           brew audit --cask --strict --online nextxch/tap/nextxch-desktop
           brew livecheck --cask nextxch/tap/nextxch-desktop
