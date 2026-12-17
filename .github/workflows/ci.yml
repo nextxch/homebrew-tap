@@ -1,0 +1,25 @@
+name: Audit Casks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  audit:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout tap into Homebrew tap directory
+        uses: actions/checkout@v4
+        with:
+          path: tap
+
+      - name: Link tap and audit casks
+        run: |
+          TAP_DIR="$(brew --repository)/Library/Taps/nextxch/homebrew-tap"
+          mkdir -p "$(dirname "$TAP_DIR")"
+          rm -rf "$TAP_DIR"
+          ln -s "$PWD/tap" "$TAP_DIR"
+          brew style nextxch/tap/nextxch-desktop
+          brew audit --cask --strict --online nextxch/tap/nextxch-desktop
+          brew livecheck --cask nextxch/tap/nextxch-desktop
