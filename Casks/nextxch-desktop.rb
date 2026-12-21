@@ -1,9 +1,9 @@
 cask "nextxch-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.7.0"
-  sha256 arm:   "79732a54b3664727e166fc188e19e0014275548992ecc025e5674486203017de",
-         intel: "4904e98ec9622c242f22baa63f85434ad95906f4225d4ba002ce2d4cde9661d6"
+  version "1.8.0"
+  sha256 arm:   "9a61b6973dd5ab1305088c5264864bffd30b8061d2bfd3a2a376fc2cc550a426",
+         intel: "e4f43dfc56f4cf549489c96825f1414a727d8562eacdd8a85c57c044091015cb"
 
   url "https://nextxch.com/downloads/desktop/nextxch-desktop-#{version}-macos-#{arch}.dmg"
   name "nextxch Desktop"
