@@ -1,7 +1,7 @@
 # nextxch Homebrew Tap - Official macOS Casks
 
 [![Audit Casks](https://img.shields.io/github/actions/workflow/status/nextxch/homebrew-tap/ci.yml?branch=main&style=flat-square&label=Audit%20Casks)](https://github.com/nextxch/homebrew-tap/actions/workflows/ci.yml)
-[![nextxch Desktop](https://img.shields.io/badge/nextxch%20Desktop-v1.8.1-059669?style=flat-square)](https://nextxch.com/desktop/)
+[![nextxch Desktop](https://img.shields.io/badge/nextxch%20Desktop-v1.8.2-059669?style=flat-square)](https://nextxch.com/desktop/)
 [![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-111827?style=flat-square)](https://nextxch.com/desktop/)
 [![Apple Notarized](https://img.shields.io/badge/Apple-Developer%20ID%20%26%20Notarized-2563EB?style=flat-square)](https://nextxch.com/trust/)
 [![Made in Germany](https://img.shields.io/badge/Engineered%20in-Germany%20(EU)-1E293B?style=flat-square)](https://nextxch.com/compliance/)
@@ -34,7 +34,7 @@ brew install --cask nextxch/tap/nextxch-desktop
 
 | Cask Token | Application | Latest Version | Architectures | Signing & Notarization |
 | :--- | :--- | :--- | :--- | :--- |
-| `nextxch-desktop` | [nextxch Desktop](Casks/nextxch-desktop.rb) | `1.8.1` | Apple Silicon (`arm64`), Intel (`x86_64`) | Apple Developer ID (`iqmeta GmbH`), notarized & stapled |
+| `nextxch-desktop` | [nextxch Desktop](Casks/nextxch-desktop.rb) | `1.8.2` | Apple Silicon (`arm64`), Intel (`x86_64`) | Apple Developer ID (`iqmeta GmbH`), notarized & stapled |
 
 ---
 

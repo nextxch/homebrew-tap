@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-This Homebrew tap tracks the latest stable release of **nextxch Desktop** (`1.8.x`, currently `1.8.1`).
+This Homebrew tap tracks the latest stable release of **nextxch Desktop** (`1.8.x`, currently `1.8.2`).
 
 ## Reporting a Vulnerability
 
