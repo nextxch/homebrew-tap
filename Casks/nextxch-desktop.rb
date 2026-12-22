@@ -12,19 +12,27 @@ cask "nextxch-desktop" do
 
   livecheck do
     url "https://nextxch.com/downloads/desktop/latest.json"
-    strategy :json do |json|
-      json["version"]
+    regex(/nextxch-desktop[._-]v?(\d+(?:\.\d+)+)-macos-arm64\.dmg/i)
+    strategy :json do |json, regex|
+      match = json.dig("platforms", "macos-aarch64", "url")&.match(regex)
+      next if match.blank?
+
+      match[1]
     end
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: ">= :big_sur"
 
   app "nextxch Desktop.app"
+
+  uninstall quit: "com.iqmeta.nextxch.desktop"
 
   zap trash: [
     "~/Library/Application Support/com.iqmeta.nextxch.desktop",
     "~/Library/Caches/com.iqmeta.nextxch.desktop",
+    "~/Library/HTTPStorages/com.iqmeta.nextxch.desktop",
+    "~/Library/Logs/com.iqmeta.nextxch.desktop",
     "~/Library/Preferences/com.iqmeta.nextxch.desktop.plist",
     "~/Library/Saved Application State/com.iqmeta.nextxch.desktop.savedState",
     "~/Library/WebKit/com.iqmeta.nextxch.desktop",

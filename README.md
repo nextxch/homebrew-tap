@@ -17,17 +17,17 @@ Official [Homebrew](https://brew.sh/) tap for **nextxch** desktop packages on ma
 
 ## Quick Install
 
-Install **nextxch Desktop** in one command on Apple Silicon (`arm64`) or Intel (`x86_64`):
+Install **nextxch Desktop** on Apple Silicon (`arm64`) or Intel (`x86_64`, macOS 11 Big Sur or newer):
 
 ```bash
-brew install --cask nextxch/tap/nextxch-desktop
+brew tap nextxch/tap && brew install --cask nextxch/tap/nextxch-desktop
 ```
 
-Or add the tap first and install:
+Or run both commands separately:
 
 ```bash
 brew tap nextxch/tap
-brew install --cask nextxch-desktop
+brew install --cask nextxch/tap/nextxch-desktop
 ```
 
 ## Available Casks
@@ -98,7 +98,7 @@ codesign -dv --verbose=4 "/Applications/nextxch Desktop.app"
 **nextxch Desktop** ist der native, offline-faehige E-Mail-, Kalender-, Kontakte- und Groupware-Client von iqmeta GmbH (kostenlos und werbefrei fuer nextxch Server sowie beliebige IMAP-/SMTP-/CalDAV-/CardDAV-Postfaecher):
 
 ```bash
-brew install --cask nextxch/tap/nextxch-desktop
+brew tap nextxch/tap && brew install --cask nextxch/tap/nextxch-desktop
 ```
 
 Alle macOS-Pakete (Apple Silicon und Intel) sind mit Apple Developer ID (`iqmeta GmbH`) signiert und von Apple notarisiert. Weitere Infos und Downloads fuer Windows, macOS und Raspberry Pi 5 finden Sie unter [nextxch.com/de/desktop/](https://nextxch.com/de/desktop/).
